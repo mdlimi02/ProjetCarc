@@ -1,0 +1,994 @@
+graph {
+graph [pad="0.212,0.055" bgcolor=lightgray ]
+  node [shape = circle, width=0.6]
+  0 [pos = "-1.000000, 2.000000!", label = "0", width = 0.6, style = filled, fillcolor=greenyellow]
+  1 [pos = "0.000000, 2.000000!", label = "1", width = 0.6, style = filled, fillcolor=greenyellow]
+  2 [pos = "1.000000, 2.000000!", label = "2", width = 0.6, style = filled, fillcolor=greenyellow]
+  3 [pos = "2.000000, 1.000000!", label = "3", width = 0.6, style = filled, fillcolor=greenyellow]
+  4 [pos = "2.000000, 0.000000!", label = "4", width = 0.6, style = filled, fillcolor=gray70]
+  5 [pos = "2.000000, -1.000000!", label = "5", width = 0.6, style = filled, fillcolor=greenyellow]
+  6 [pos = "1.000000, -2.000000!", label = "6", width = 0.6, style = filled, fillcolor=saddlebrown]
+  7 [pos = "0.000000, -2.000000!", label = "7", width = 0.6, style = filled, fillcolor=saddlebrown]
+  8 [pos = "-1.000000, -2.000000!", label = "8", width = 0.6, style = filled, fillcolor=saddlebrown]
+  9 [pos = "-2.000000, -1.000000!", label = "9", width = 0.6, style = filled, fillcolor=greenyellow]
+  10 [pos = "-2.000000, 0.000000!", label = "10", width = 0.6, style = filled, fillcolor=gray70]
+  11 [pos = "-2.000000, 1.000000!", label = "11", width = 0.6, style = filled, fillcolor=greenyellow]
+  12 [pos = "0.000000, 0.000000!", label = "12", width = 0.6, style = filled, fillcolor=gray70]
+  13 [pos = "-1.000000, 7.000000!", label = "13", width = 0.6, style = filled, fillcolor=greenyellow]
+  14 [pos = "0.000000, 7.000000!", label = "14", width = 0.6, style = filled, fillcolor=greenyellow]
+  15 [pos = "1.000000, 7.000000!", label = "15", width = 0.6, style = filled, fillcolor=greenyellow]
+  16 [pos = "2.000000, 6.000000!", label = "16", width = 0.6, style = filled, fillcolor=greenyellow]
+  17 [pos = "2.000000, 5.000000!", label = "17", width = 0.6, style = filled, fillcolor=greenyellow]
+  18 [pos = "2.000000, 4.000000!", label = "18", width = 0.6, style = filled, fillcolor=greenyellow]
+  19 [pos = "1.000000, 3.000000!", label = "19", width = 0.6, style = filled, fillcolor=greenyellow]
+  20 [pos = "0.000000, 3.000000!", label = "20", width = 0.6, style = filled, fillcolor=greenyellow]
+  21 [pos = "-1.000000, 3.000000!", label = "21", width = 0.6, style = filled, fillcolor=greenyellow]
+  22 [pos = "-2.000000, 4.000000!", label = "22", width = 0.6, style = filled, fillcolor=greenyellow]
+  23 [pos = "-2.000000, 5.000000!", label = "23", width = 0.6, style = filled, fillcolor=greenyellow]
+  24 [pos = "-2.000000, 6.000000!", label = "24", width = 0.6, style = filled, fillcolor=greenyellow]
+  25 [pos = "0.000000, 5.000000!", label = "25", width = 0.6, style = filled, fillcolor=greenyellow]
+  26 [pos = "-6.000000, 2.000000!", label = "26", width = 0.6, style = filled, fillcolor=greenyellow]
+  27 [pos = "-5.000000, 2.000000!", label = "27", width = 0.6, style = filled, fillcolor=greenyellow]
+  28 [pos = "-4.000000, 2.000000!", label = "28", width = 0.6, style = filled, fillcolor=greenyellow]
+  29 [pos = "-3.000000, 1.000000!", label = "29", width = 0.6, style = filled, fillcolor=greenyellow]
+  30 [pos = "-3.000000, 0.000000!", label = "30", width = 0.6, style = filled, fillcolor=greenyellow]
+  31 [pos = "-3.000000, -1.000000!", label = "31", width = 0.6, style = filled, fillcolor=greenyellow]
+  32 [pos = "-4.000000, -2.000000!", label = "32", width = 0.6, style = filled, fillcolor=greenyellow]
+  33 [pos = "-5.000000, -2.000000!", label = "33", width = 0.6, style = filled, fillcolor=greenyellow]
+  34 [pos = "-6.000000, -2.000000!", label = "34", width = 0.6, style = filled, fillcolor=greenyellow]
+  35 [pos = "-7.000000, -1.000000!", label = "35", width = 0.6, style = filled, fillcolor=greenyellow]
+  36 [pos = "-7.000000, 0.000000!", label = "36", width = 0.6, style = filled, fillcolor=greenyellow]
+  37 [pos = "-7.000000, 1.000000!", label = "37", width = 0.6, style = filled, fillcolor=greenyellow]
+  38 [pos = "-5.000000, 0.000000!", label = "38", width = 0.6, style = filled, fillcolor=greenyellow]
+  39 [pos = "-11.000000, 2.000000!", label = "39", width = 0.6, style = filled, fillcolor=greenyellow]
+  40 [pos = "-10.000000, 2.000000!", label = "40", width = 0.6, style = filled, fillcolor=greenyellow]
+  41 [pos = "-9.000000, 2.000000!", label = "41", width = 0.6, style = filled, fillcolor=greenyellow]
+  42 [pos = "-8.000000, 1.000000!", label = "42", width = 0.6, style = filled, fillcolor=greenyellow]
+  43 [pos = "-8.000000, 0.000000!", label = "43", width = 0.6, style = filled, fillcolor=greenyellow]
+  44 [pos = "-8.000000, -1.000000!", label = "44", width = 0.6, style = filled, fillcolor=greenyellow]
+  45 [pos = "-9.000000, -2.000000!", label = "45", width = 0.6, style = filled, fillcolor=greenyellow]
+  46 [pos = "-10.000000, -2.000000!", label = "46", width = 0.6, style = filled, fillcolor=greenyellow]
+  47 [pos = "-11.000000, -2.000000!", label = "47", width = 0.6, style = filled, fillcolor=greenyellow]
+  48 [pos = "-12.000000, -1.000000!", label = "48", width = 0.6, style = filled, fillcolor=greenyellow]
+  49 [pos = "-12.000000, 0.000000!", label = "49", width = 0.6, style = filled, fillcolor=greenyellow]
+  50 [pos = "-12.000000, 1.000000!", label = "50", width = 0.6, style = filled, fillcolor=greenyellow]
+  51 [pos = "-10.000000, 0.000000!", label = "51", width = 0.6, style = filled, fillcolor=greenyellow]
+  52 [pos = "-16.000000, 2.000000!", label = "52", width = 0.6, style = filled, fillcolor=greenyellow]
+  53 [pos = "-15.000000, 2.000000!", label = "53", width = 0.6, style = filled, fillcolor=gray70]
+  54 [pos = "-14.000000, 2.000000!", label = "54", width = 0.6, style = filled, fillcolor=greenyellow]
+  55 [pos = "-13.000000, 1.000000!", label = "55", width = 0.6, style = filled, fillcolor=greenyellow]
+  56 [pos = "-13.000000, 0.000000!", label = "56", width = 0.6, style = filled, fillcolor=gray70]
+  57 [pos = "-13.000000, -1.000000!", label = "57", width = 0.6, style = filled, fillcolor=greenyellow]
+  58 [pos = "-14.000000, -2.000000!", label = "58", width = 0.6, style = filled, fillcolor=greenyellow]
+  59 [pos = "-15.000000, -2.000000!", label = "59", width = 0.6, style = filled, fillcolor=gray70]
+  60 [pos = "-16.000000, -2.000000!", label = "60", width = 0.6, style = filled, fillcolor=greenyellow]
+  61 [pos = "-17.000000, -1.000000!", label = "61", width = 0.6, style = filled, fillcolor=greenyellow]
+  62 [pos = "-17.000000, 0.000000!", label = "62", width = 0.6, style = filled, fillcolor=gray70]
+  63 [pos = "-17.000000, 1.000000!", label = "63", width = 0.6, style = filled, fillcolor=greenyellow]
+  64 [pos = "-15.000000, 0.000000!", label = "64", width = 0.6, style = filled, fillcolor=webpurple]
+  65 [pos = "-21.000000, 2.000000!", label = "65", width = 0.6, style = filled, fillcolor=greenyellow]
+  66 [pos = "-20.000000, 2.000000!", label = "66", width = 0.6, style = filled, fillcolor=gray70]
+  67 [pos = "-19.000000, 2.000000!", label = "67", width = 0.6, style = filled, fillcolor=greenyellow]
+  68 [pos = "-18.000000, 1.000000!", label = "68", width = 0.6, style = filled, fillcolor=greenyellow]
+  69 [pos = "-18.000000, 0.000000!", label = "69", width = 0.6, style = filled, fillcolor=gray70]
+  70 [pos = "-18.000000, -1.000000!", label = "70", width = 0.6, style = filled, fillcolor=greenyellow]
+  71 [pos = "-19.000000, -2.000000!", label = "71", width = 0.6, style = filled, fillcolor=greenyellow]
+  72 [pos = "-20.000000, -2.000000!", label = "72", width = 0.6, style = filled, fillcolor=gray70]
+  73 [pos = "-21.000000, -2.000000!", label = "73", width = 0.6, style = filled, fillcolor=greenyellow]
+  74 [pos = "-22.000000, -1.000000!", label = "74", width = 0.6, style = filled, fillcolor=greenyellow]
+  75 [pos = "-22.000000, 0.000000!", label = "75", width = 0.6, style = filled, fillcolor=gray70]
+  76 [pos = "-22.000000, 1.000000!", label = "76", width = 0.6, style = filled, fillcolor=greenyellow]
+  77 [pos = "-20.000000, 0.000000!", label = "77", width = 0.6, style = filled, fillcolor=webpurple]
+  78 [pos = "-26.000000, 2.000000!", label = "78", width = 0.6, style = filled, fillcolor=saddlebrown]
+  79 [pos = "-25.000000, 2.000000!", label = "79", width = 0.6, style = filled, fillcolor=saddlebrown]
+  80 [pos = "-24.000000, 2.000000!", label = "80", width = 0.6, style = filled, fillcolor=saddlebrown]
+  81 [pos = "-23.000000, 1.000000!", label = "81", width = 0.6, style = filled, fillcolor=greenyellow]
+  82 [pos = "-23.000000, 0.000000!", label = "82", width = 0.6, style = filled, fillcolor=gray70]
+  83 [pos = "-23.000000, -1.000000!", label = "83", width = 0.6, style = filled, fillcolor=greenyellow]
+  84 [pos = "-24.000000, -2.000000!", label = "84", width = 0.6, style = filled, fillcolor=greenyellow]
+  85 [pos = "-25.000000, -2.000000!", label = "85", width = 0.6, style = filled, fillcolor=greenyellow]
+  86 [pos = "-26.000000, -2.000000!", label = "86", width = 0.6, style = filled, fillcolor=greenyellow]
+  87 [pos = "-27.000000, -1.000000!", label = "87", width = 0.6, style = filled, fillcolor=greenyellow]
+  88 [pos = "-27.000000, 0.000000!", label = "88", width = 0.6, style = filled, fillcolor=gray70]
+  89 [pos = "-27.000000, 1.000000!", label = "89", width = 0.6, style = filled, fillcolor=greenyellow]
+  90 [pos = "-25.000000, 0.000000!", label = "90", width = 0.6, style = filled, fillcolor=gray70]
+  91 [pos = "-31.000000, 2.000000!", label = "91", width = 0.6, style = filled, fillcolor=saddlebrown]
+  92 [pos = "-30.000000, 2.000000!", label = "92", width = 0.6, style = filled, fillcolor=saddlebrown]
+  93 [pos = "-29.000000, 2.000000!", label = "93", width = 0.6, style = filled, fillcolor=saddlebrown]
+  94 [pos = "-28.000000, 1.000000!", label = "94", width = 0.6, style = filled, fillcolor=greenyellow]
+  95 [pos = "-28.000000, 0.000000!", label = "95", width = 0.6, style = filled, fillcolor=gray70]
+  96 [pos = "-28.000000, -1.000000!", label = "96", width = 0.6, style = filled, fillcolor=greenyellow]
+  97 [pos = "-29.000000, -2.000000!", label = "97", width = 0.6, style = filled, fillcolor=greenyellow]
+  98 [pos = "-30.000000, -2.000000!", label = "98", width = 0.6, style = filled, fillcolor=greenyellow]
+  99 [pos = "-31.000000, -2.000000!", label = "99", width = 0.6, style = filled, fillcolor=greenyellow]
+  100 [pos = "-32.000000, -1.000000!", label = "100", width = 0.6, style = filled, fillcolor=greenyellow]
+  101 [pos = "-32.000000, 0.000000!", label = "101", width = 0.6, style = filled, fillcolor=gray70]
+  102 [pos = "-32.000000, 1.000000!", label = "102", width = 0.6, style = filled, fillcolor=greenyellow]
+  103 [pos = "-30.000000, 0.000000!", label = "103", width = 0.6, style = filled, fillcolor=gray70]
+  104 [pos = "-31.000000, -3.000000!", label = "104", width = 0.6, style = filled, fillcolor=greenyellow]
+  105 [pos = "-30.000000, -3.000000!", label = "105", width = 0.6, style = filled, fillcolor=greenyellow]
+  106 [pos = "-29.000000, -3.000000!", label = "106", width = 0.6, style = filled, fillcolor=greenyellow]
+  107 [pos = "-28.000000, -4.000000!", label = "107", width = 0.6, style = filled, fillcolor=greenyellow]
+  108 [pos = "-28.000000, -5.000000!", label = "108", width = 0.6, style = filled, fillcolor=greenyellow]
+  109 [pos = "-28.000000, -6.000000!", label = "109", width = 0.6, style = filled, fillcolor=greenyellow]
+  110 [pos = "-29.000000, -7.000000!", label = "110", width = 0.6, style = filled, fillcolor=greenyellow]
+  111 [pos = "-30.000000, -7.000000!", label = "111", width = 0.6, style = filled, fillcolor=greenyellow]
+  112 [pos = "-31.000000, -7.000000!", label = "112", width = 0.6, style = filled, fillcolor=greenyellow]
+  113 [pos = "-32.000000, -6.000000!", label = "113", width = 0.6, style = filled, fillcolor=greenyellow]
+  114 [pos = "-32.000000, -5.000000!", label = "114", width = 0.6, style = filled, fillcolor=greenyellow]
+  115 [pos = "-32.000000, -4.000000!", label = "115", width = 0.6, style = filled, fillcolor=greenyellow]
+  116 [pos = "-30.000000, -5.000000!", label = "116", width = 0.6, style = filled, fillcolor=greenyellow]
+  117 [pos = "-36.000000, -3.000000!", label = "117", width = 0.6, style = filled, fillcolor=greenyellow]
+  118 [pos = "-35.000000, -3.000000!", label = "118", width = 0.6, style = filled, fillcolor=greenyellow]
+  119 [pos = "-34.000000, -3.000000!", label = "119", width = 0.6, style = filled, fillcolor=greenyellow]
+  120 [pos = "-33.000000, -4.000000!", label = "120", width = 0.6, style = filled, fillcolor=greenyellow]
+  121 [pos = "-33.000000, -5.000000!", label = "121", width = 0.6, style = filled, fillcolor=greenyellow]
+  122 [pos = "-33.000000, -6.000000!", label = "122", width = 0.6, style = filled, fillcolor=greenyellow]
+  123 [pos = "-34.000000, -7.000000!", label = "123", width = 0.6, style = filled, fillcolor=greenyellow]
+  124 [pos = "-35.000000, -7.000000!", label = "124", width = 0.6, style = filled, fillcolor=greenyellow]
+  125 [pos = "-36.000000, -7.000000!", label = "125", width = 0.6, style = filled, fillcolor=greenyellow]
+  126 [pos = "-37.000000, -6.000000!", label = "126", width = 0.6, style = filled, fillcolor=greenyellow]
+  127 [pos = "-37.000000, -5.000000!", label = "127", width = 0.6, style = filled, fillcolor=greenyellow]
+  128 [pos = "-37.000000, -4.000000!", label = "128", width = 0.6, style = filled, fillcolor=greenyellow]
+  129 [pos = "-35.000000, -5.000000!", label = "129", width = 0.6, style = filled, fillcolor=greenyellow]
+  130 [pos = "-36.000000, 2.000000!", label = "130", width = 0.6, style = filled, fillcolor=saddlebrown]
+  131 [pos = "-35.000000, 2.000000!", label = "131", width = 0.6, style = filled, fillcolor=saddlebrown]
+  132 [pos = "-34.000000, 2.000000!", label = "132", width = 0.6, style = filled, fillcolor=saddlebrown]
+  133 [pos = "-33.000000, 1.000000!", label = "133", width = 0.6, style = filled, fillcolor=greenyellow]
+  134 [pos = "-33.000000, 0.000000!", label = "134", width = 0.6, style = filled, fillcolor=gray70]
+  135 [pos = "-33.000000, -1.000000!", label = "135", width = 0.6, style = filled, fillcolor=greenyellow]
+  136 [pos = "-34.000000, -2.000000!", label = "136", width = 0.6, style = filled, fillcolor=greenyellow]
+  137 [pos = "-35.000000, -2.000000!", label = "137", width = 0.6, style = filled, fillcolor=greenyellow]
+  138 [pos = "-36.000000, -2.000000!", label = "138", width = 0.6, style = filled, fillcolor=greenyellow]
+  139 [pos = "-37.000000, -1.000000!", label = "139", width = 0.6, style = filled, fillcolor=greenyellow]
+  140 [pos = "-37.000000, 0.000000!", label = "140", width = 0.6, style = filled, fillcolor=gray70]
+  141 [pos = "-37.000000, 1.000000!", label = "141", width = 0.6, style = filled, fillcolor=greenyellow]
+  142 [pos = "-35.000000, 0.000000!", label = "142", width = 0.6, style = filled, fillcolor=gray70]
+  143 [pos = "-41.000000, 2.000000!", label = "143", width = 0.6, style = filled, fillcolor=greenyellow]
+  144 [pos = "-40.000000, 2.000000!", label = "144", width = 0.6, style = filled, fillcolor=greenyellow]
+  145 [pos = "-39.000000, 2.000000!", label = "145", width = 0.6, style = filled, fillcolor=greenyellow]
+  146 [pos = "-38.000000, 1.000000!", label = "146", width = 0.6, style = filled, fillcolor=greenyellow]
+  147 [pos = "-38.000000, 0.000000!", label = "147", width = 0.6, style = filled, fillcolor=gray70]
+  148 [pos = "-38.000000, -1.000000!", label = "148", width = 0.6, style = filled, fillcolor=greenyellow]
+  149 [pos = "-39.000000, -2.000000!", label = "149", width = 0.6, style = filled, fillcolor=saddlebrown]
+  150 [pos = "-40.000000, -2.000000!", label = "150", width = 0.6, style = filled, fillcolor=saddlebrown]
+  151 [pos = "-41.000000, -2.000000!", label = "151", width = 0.6, style = filled, fillcolor=saddlebrown]
+  152 [pos = "-42.000000, -1.000000!", label = "152", width = 0.6, style = filled, fillcolor=greenyellow]
+  153 [pos = "-42.000000, 0.000000!", label = "153", width = 0.6, style = filled, fillcolor=gray70]
+  154 [pos = "-42.000000, 1.000000!", label = "154", width = 0.6, style = filled, fillcolor=greenyellow]
+  155 [pos = "-40.000000, 0.000000!", label = "155", width = 0.6, style = filled, fillcolor=gray70]
+  156 [pos = "-46.000000, 2.000000!", label = "156", width = 0.6, style = filled, fillcolor=saddlebrown]
+  157 [pos = "-45.000000, 2.000000!", label = "157", width = 0.6, style = filled, fillcolor=saddlebrown]
+  158 [pos = "-44.000000, 2.000000!", label = "158", width = 0.6, style = filled, fillcolor=saddlebrown]
+  159 [pos = "-43.000000, 1.000000!", label = "159", width = 0.6, style = filled, fillcolor=greenyellow]
+  160 [pos = "-43.000000, 0.000000!", label = "160", width = 0.6, style = filled, fillcolor=gray70]
+  161 [pos = "-43.000000, -1.000000!", label = "161", width = 0.6, style = filled, fillcolor=greenyellow]
+  162 [pos = "-44.000000, -2.000000!", label = "162", width = 0.6, style = filled, fillcolor=greenyellow]
+  163 [pos = "-45.000000, -2.000000!", label = "163", width = 0.6, style = filled, fillcolor=greenyellow]
+  164 [pos = "-46.000000, -2.000000!", label = "164", width = 0.6, style = filled, fillcolor=greenyellow]
+  165 [pos = "-47.000000, -1.000000!", label = "165", width = 0.6, style = filled, fillcolor=greenyellow]
+  166 [pos = "-47.000000, 0.000000!", label = "166", width = 0.6, style = filled, fillcolor=gray70]
+  167 [pos = "-47.000000, 1.000000!", label = "167", width = 0.6, style = filled, fillcolor=greenyellow]
+  168 [pos = "-45.000000, 0.000000!", label = "168", width = 0.6, style = filled, fillcolor=gray70]
+  169 [pos = "-46.000000, -3.000000!", label = "169", width = 0.6, style = filled, fillcolor=greenyellow]
+  170 [pos = "-45.000000, -3.000000!", label = "170", width = 0.6, style = filled, fillcolor=greenyellow]
+  171 [pos = "-44.000000, -3.000000!", label = "171", width = 0.6, style = filled, fillcolor=greenyellow]
+  172 [pos = "-43.000000, -4.000000!", label = "172", width = 0.6, style = filled, fillcolor=greenyellow]
+  173 [pos = "-43.000000, -5.000000!", label = "173", width = 0.6, style = filled, fillcolor=greenyellow]
+  174 [pos = "-43.000000, -6.000000!", label = "174", width = 0.6, style = filled, fillcolor=greenyellow]
+  175 [pos = "-44.000000, -7.000000!", label = "175", width = 0.6, style = filled, fillcolor=greenyellow]
+  176 [pos = "-45.000000, -7.000000!", label = "176", width = 0.6, style = filled, fillcolor=greenyellow]
+  177 [pos = "-46.000000, -7.000000!", label = "177", width = 0.6, style = filled, fillcolor=greenyellow]
+  178 [pos = "-47.000000, -6.000000!", label = "178", width = 0.6, style = filled, fillcolor=greenyellow]
+  179 [pos = "-47.000000, -5.000000!", label = "179", width = 0.6, style = filled, fillcolor=greenyellow]
+  180 [pos = "-47.000000, -4.000000!", label = "180", width = 0.6, style = filled, fillcolor=greenyellow]
+  181 [pos = "-45.000000, -5.000000!", label = "181", width = 0.6, style = filled, fillcolor=greenyellow]
+  182 [pos = "-51.000000, 2.000000!", label = "182", width = 0.6, style = filled, fillcolor=saddlebrown]
+  183 [pos = "-50.000000, 2.000000!", label = "183", width = 0.6, style = filled, fillcolor=saddlebrown]
+  184 [pos = "-49.000000, 2.000000!", label = "184", width = 0.6, style = filled, fillcolor=saddlebrown]
+  185 [pos = "-48.000000, 1.000000!", label = "185", width = 0.6, style = filled, fillcolor=greenyellow]
+  186 [pos = "-48.000000, 0.000000!", label = "186", width = 0.6, style = filled, fillcolor=gray70]
+  187 [pos = "-48.000000, -1.000000!", label = "187", width = 0.6, style = filled, fillcolor=greenyellow]
+  188 [pos = "-49.000000, -2.000000!", label = "188", width = 0.6, style = filled, fillcolor=greenyellow]
+  189 [pos = "-50.000000, -2.000000!", label = "189", width = 0.6, style = filled, fillcolor=greenyellow]
+  190 [pos = "-51.000000, -2.000000!", label = "190", width = 0.6, style = filled, fillcolor=greenyellow]
+  191 [pos = "-52.000000, -1.000000!", label = "191", width = 0.6, style = filled, fillcolor=greenyellow]
+  192 [pos = "-52.000000, 0.000000!", label = "192", width = 0.6, style = filled, fillcolor=gray70]
+  193 [pos = "-52.000000, 1.000000!", label = "193", width = 0.6, style = filled, fillcolor=greenyellow]
+  194 [pos = "-50.000000, 0.000000!", label = "194", width = 0.6, style = filled, fillcolor=gray70]
+  195 [pos = "-51.000000, -3.000000!", label = "195", width = 0.6, style = filled, fillcolor=greenyellow]
+  196 [pos = "-50.000000, -3.000000!", label = "196", width = 0.6, style = filled, fillcolor=greenyellow]
+  197 [pos = "-49.000000, -3.000000!", label = "197", width = 0.6, style = filled, fillcolor=greenyellow]
+  198 [pos = "-48.000000, -4.000000!", label = "198", width = 0.6, style = filled, fillcolor=greenyellow]
+  199 [pos = "-48.000000, -5.000000!", label = "199", width = 0.6, style = filled, fillcolor=greenyellow]
+  200 [pos = "-48.000000, -6.000000!", label = "200", width = 0.6, style = filled, fillcolor=greenyellow]
+  201 [pos = "-49.000000, -7.000000!", label = "201", width = 0.6, style = filled, fillcolor=greenyellow]
+  202 [pos = "-50.000000, -7.000000!", label = "202", width = 0.6, style = filled, fillcolor=greenyellow]
+  203 [pos = "-51.000000, -7.000000!", label = "203", width = 0.6, style = filled, fillcolor=greenyellow]
+  204 [pos = "-52.000000, -6.000000!", label = "204", width = 0.6, style = filled, fillcolor=greenyellow]
+  205 [pos = "-52.000000, -5.000000!", label = "205", width = 0.6, style = filled, fillcolor=greenyellow]
+  206 [pos = "-52.000000, -4.000000!", label = "206", width = 0.6, style = filled, fillcolor=greenyellow]
+  207 [pos = "-50.000000, -5.000000!", label = "207", width = 0.6, style = filled, fillcolor=greenyellow]
+  208 [pos = "-56.000000, -3.000000!", label = "208", width = 0.6, style = filled, fillcolor=greenyellow]
+  209 [pos = "-55.000000, -3.000000!", label = "209", width = 0.6, style = filled, fillcolor=greenyellow]
+  210 [pos = "-54.000000, -3.000000!", label = "210", width = 0.6, style = filled, fillcolor=greenyellow]
+  211 [pos = "-53.000000, -4.000000!", label = "211", width = 0.6, style = filled, fillcolor=greenyellow]
+  212 [pos = "-53.000000, -5.000000!", label = "212", width = 0.6, style = filled, fillcolor=greenyellow]
+  213 [pos = "-53.000000, -6.000000!", label = "213", width = 0.6, style = filled, fillcolor=greenyellow]
+  214 [pos = "-54.000000, -7.000000!", label = "214", width = 0.6, style = filled, fillcolor=greenyellow]
+  215 [pos = "-55.000000, -7.000000!", label = "215", width = 0.6, style = filled, fillcolor=greenyellow]
+  216 [pos = "-56.000000, -7.000000!", label = "216", width = 0.6, style = filled, fillcolor=greenyellow]
+  217 [pos = "-57.000000, -6.000000!", label = "217", width = 0.6, style = filled, fillcolor=greenyellow]
+  218 [pos = "-57.000000, -5.000000!", label = "218", width = 0.6, style = filled, fillcolor=greenyellow]
+  219 [pos = "-57.000000, -4.000000!", label = "219", width = 0.6, style = filled, fillcolor=greenyellow]
+  220 [pos = "-55.000000, -5.000000!", label = "220", width = 0.6, style = filled, fillcolor=greenyellow]
+  221 [pos = "-56.000000, 2.000000!", label = "221", width = 0.6, style = filled, fillcolor=saddlebrown]
+  222 [pos = "-55.000000, 2.000000!", label = "222", width = 0.6, style = filled, fillcolor=saddlebrown]
+  223 [pos = "-54.000000, 2.000000!", label = "223", width = 0.6, style = filled, fillcolor=saddlebrown]
+  224 [pos = "-53.000000, 1.000000!", label = "224", width = 0.6, style = filled, fillcolor=greenyellow]
+  225 [pos = "-53.000000, 0.000000!", label = "225", width = 0.6, style = filled, fillcolor=gray70]
+  226 [pos = "-53.000000, -1.000000!", label = "226", width = 0.6, style = filled, fillcolor=greenyellow]
+  227 [pos = "-54.000000, -2.000000!", label = "227", width = 0.6, style = filled, fillcolor=greenyellow]
+  228 [pos = "-55.000000, -2.000000!", label = "228", width = 0.6, style = filled, fillcolor=greenyellow]
+  229 [pos = "-56.000000, -2.000000!", label = "229", width = 0.6, style = filled, fillcolor=greenyellow]
+  230 [pos = "-57.000000, -1.000000!", label = "230", width = 0.6, style = filled, fillcolor=greenyellow]
+  231 [pos = "-57.000000, 0.000000!", label = "231", width = 0.6, style = filled, fillcolor=gray70]
+  232 [pos = "-57.000000, 1.000000!", label = "232", width = 0.6, style = filled, fillcolor=greenyellow]
+  233 [pos = "-55.000000, 0.000000!", label = "233", width = 0.6, style = filled, fillcolor=gray70]
+  234 [pos = "-61.000000, -3.000000!", label = "234", width = 0.6, style = filled, fillcolor=greenyellow]
+  235 [pos = "-60.000000, -3.000000!", label = "235", width = 0.6, style = filled, fillcolor=greenyellow]
+  236 [pos = "-59.000000, -3.000000!", label = "236", width = 0.6, style = filled, fillcolor=greenyellow]
+  237 [pos = "-58.000000, -4.000000!", label = "237", width = 0.6, style = filled, fillcolor=greenyellow]
+  238 [pos = "-58.000000, -5.000000!", label = "238", width = 0.6, style = filled, fillcolor=greenyellow]
+  239 [pos = "-58.000000, -6.000000!", label = "239", width = 0.6, style = filled, fillcolor=greenyellow]
+  240 [pos = "-59.000000, -7.000000!", label = "240", width = 0.6, style = filled, fillcolor=greenyellow]
+  241 [pos = "-60.000000, -7.000000!", label = "241", width = 0.6, style = filled, fillcolor=greenyellow]
+  242 [pos = "-61.000000, -7.000000!", label = "242", width = 0.6, style = filled, fillcolor=greenyellow]
+  243 [pos = "-62.000000, -6.000000!", label = "243", width = 0.6, style = filled, fillcolor=greenyellow]
+  244 [pos = "-62.000000, -5.000000!", label = "244", width = 0.6, style = filled, fillcolor=greenyellow]
+  245 [pos = "-62.000000, -4.000000!", label = "245", width = 0.6, style = filled, fillcolor=greenyellow]
+  246 [pos = "-60.000000, -5.000000!", label = "246", width = 0.6, style = filled, fillcolor=greenyellow]
+  247 [pos = "-61.000000, -8.000000!", label = "247", width = 0.6, style = filled, fillcolor=greenyellow]
+  248 [pos = "-60.000000, -8.000000!", label = "248", width = 0.6, style = filled, fillcolor=greenyellow]
+  249 [pos = "-59.000000, -8.000000!", label = "249", width = 0.6, style = filled, fillcolor=greenyellow]
+  250 [pos = "-58.000000, -9.000000!", label = "250", width = 0.6, style = filled, fillcolor=greenyellow]
+  251 [pos = "-58.000000, -10.000000!", label = "251", width = 0.6, style = filled, fillcolor=gray70]
+  252 [pos = "-58.000000, -11.000000!", label = "252", width = 0.6, style = filled, fillcolor=greenyellow]
+  253 [pos = "-59.000000, -12.000000!", label = "253", width = 0.6, style = filled, fillcolor=saddlebrown]
+  254 [pos = "-60.000000, -12.000000!", label = "254", width = 0.6, style = filled, fillcolor=saddlebrown]
+  255 [pos = "-61.000000, -12.000000!", label = "255", width = 0.6, style = filled, fillcolor=saddlebrown]
+  256 [pos = "-62.000000, -11.000000!", label = "256", width = 0.6, style = filled, fillcolor=greenyellow]
+  257 [pos = "-62.000000, -10.000000!", label = "257", width = 0.6, style = filled, fillcolor=gray70]
+  258 [pos = "-62.000000, -9.000000!", label = "258", width = 0.6, style = filled, fillcolor=greenyellow]
+  259 [pos = "-60.000000, -10.000000!", label = "259", width = 0.6, style = filled, fillcolor=gray70]
+  260 [pos = "-66.000000, -3.000000!", label = "260", width = 0.6, style = filled, fillcolor=greenyellow]
+  261 [pos = "-65.000000, -3.000000!", label = "261", width = 0.6, style = filled, fillcolor=greenyellow]
+  262 [pos = "-64.000000, -3.000000!", label = "262", width = 0.6, style = filled, fillcolor=greenyellow]
+  263 [pos = "-63.000000, -4.000000!", label = "263", width = 0.6, style = filled, fillcolor=greenyellow]
+  264 [pos = "-63.000000, -5.000000!", label = "264", width = 0.6, style = filled, fillcolor=greenyellow]
+  265 [pos = "-63.000000, -6.000000!", label = "265", width = 0.6, style = filled, fillcolor=greenyellow]
+  266 [pos = "-64.000000, -7.000000!", label = "266", width = 0.6, style = filled, fillcolor=greenyellow]
+  267 [pos = "-65.000000, -7.000000!", label = "267", width = 0.6, style = filled, fillcolor=greenyellow]
+  268 [pos = "-66.000000, -7.000000!", label = "268", width = 0.6, style = filled, fillcolor=greenyellow]
+  269 [pos = "-67.000000, -6.000000!", label = "269", width = 0.6, style = filled, fillcolor=greenyellow]
+  270 [pos = "-67.000000, -5.000000!", label = "270", width = 0.6, style = filled, fillcolor=greenyellow]
+  271 [pos = "-67.000000, -4.000000!", label = "271", width = 0.6, style = filled, fillcolor=greenyellow]
+  272 [pos = "-65.000000, -5.000000!", label = "272", width = 0.6, style = filled, fillcolor=greenyellow]
+  273 [pos = "-66.000000, 2.000000!", label = "273", width = 0.6, style = filled, fillcolor=saddlebrown]
+  274 [pos = "-65.000000, 2.000000!", label = "274", width = 0.6, style = filled, fillcolor=saddlebrown]
+  275 [pos = "-64.000000, 2.000000!", label = "275", width = 0.6, style = filled, fillcolor=saddlebrown]
+  276 [pos = "-63.000000, 1.000000!", label = "276", width = 0.6, style = filled, fillcolor=greenyellow]
+  277 [pos = "-63.000000, 0.000000!", label = "277", width = 0.6, style = filled, fillcolor=gray70]
+  278 [pos = "-63.000000, -1.000000!", label = "278", width = 0.6, style = filled, fillcolor=greenyellow]
+  279 [pos = "-64.000000, -2.000000!", label = "279", width = 0.6, style = filled, fillcolor=greenyellow]
+  280 [pos = "-65.000000, -2.000000!", label = "280", width = 0.6, style = filled, fillcolor=greenyellow]
+  281 [pos = "-66.000000, -2.000000!", label = "281", width = 0.6, style = filled, fillcolor=greenyellow]
+  282 [pos = "-67.000000, -1.000000!", label = "282", width = 0.6, style = filled, fillcolor=greenyellow]
+  283 [pos = "-67.000000, 0.000000!", label = "283", width = 0.6, style = filled, fillcolor=gray70]
+  284 [pos = "-67.000000, 1.000000!", label = "284", width = 0.6, style = filled, fillcolor=greenyellow]
+  285 [pos = "-65.000000, 0.000000!", label = "285", width = 0.6, style = filled, fillcolor=gray70]
+  286 [pos = "-71.000000, -3.000000!", label = "286", width = 0.6, style = filled, fillcolor=greenyellow]
+  287 [pos = "-70.000000, -3.000000!", label = "287", width = 0.6, style = filled, fillcolor=greenyellow]
+  288 [pos = "-69.000000, -3.000000!", label = "288", width = 0.6, style = filled, fillcolor=greenyellow]
+  289 [pos = "-68.000000, -4.000000!", label = "289", width = 0.6, style = filled, fillcolor=greenyellow]
+  290 [pos = "-68.000000, -5.000000!", label = "290", width = 0.6, style = filled, fillcolor=greenyellow]
+  291 [pos = "-68.000000, -6.000000!", label = "291", width = 0.6, style = filled, fillcolor=greenyellow]
+  292 [pos = "-69.000000, -7.000000!", label = "292", width = 0.6, style = filled, fillcolor=greenyellow]
+  293 [pos = "-70.000000, -7.000000!", label = "293", width = 0.6, style = filled, fillcolor=greenyellow]
+  294 [pos = "-71.000000, -7.000000!", label = "294", width = 0.6, style = filled, fillcolor=greenyellow]
+  295 [pos = "-72.000000, -6.000000!", label = "295", width = 0.6, style = filled, fillcolor=greenyellow]
+  296 [pos = "-72.000000, -5.000000!", label = "296", width = 0.6, style = filled, fillcolor=greenyellow]
+  297 [pos = "-72.000000, -4.000000!", label = "297", width = 0.6, style = filled, fillcolor=greenyellow]
+  298 [pos = "-70.000000, -5.000000!", label = "298", width = 0.6, style = filled, fillcolor=greenyellow]
+  299 [pos = "-76.000000, -3.000000!", label = "299", width = 0.6, style = filled, fillcolor=greenyellow]
+  300 [pos = "-75.000000, -3.000000!", label = "300", width = 0.6, style = filled, fillcolor=greenyellow]
+  301 [pos = "-74.000000, -3.000000!", label = "301", width = 0.6, style = filled, fillcolor=greenyellow]
+  302 [pos = "-73.000000, -4.000000!", label = "302", width = 0.6, style = filled, fillcolor=greenyellow]
+  303 [pos = "-73.000000, -5.000000!", label = "303", width = 0.6, style = filled, fillcolor=greenyellow]
+  304 [pos = "-73.000000, -6.000000!", label = "304", width = 0.6, style = filled, fillcolor=greenyellow]
+  305 [pos = "-74.000000, -7.000000!", label = "305", width = 0.6, style = filled, fillcolor=greenyellow]
+  306 [pos = "-75.000000, -7.000000!", label = "306", width = 0.6, style = filled, fillcolor=greenyellow]
+  307 [pos = "-76.000000, -7.000000!", label = "307", width = 0.6, style = filled, fillcolor=greenyellow]
+  308 [pos = "-77.000000, -6.000000!", label = "308", width = 0.6, style = filled, fillcolor=greenyellow]
+  309 [pos = "-77.000000, -5.000000!", label = "309", width = 0.6, style = filled, fillcolor=greenyellow]
+  310 [pos = "-77.000000, -4.000000!", label = "310", width = 0.6, style = filled, fillcolor=greenyellow]
+  311 [pos = "-75.000000, -5.000000!", label = "311", width = 0.6, style = filled, fillcolor=greenyellow]
+  312 [pos = "-76.000000, 2.000000!", label = "312", width = 0.6, style = filled, fillcolor=saddlebrown]
+  313 [pos = "-75.000000, 2.000000!", label = "313", width = 0.6, style = filled, fillcolor=saddlebrown]
+  314 [pos = "-74.000000, 2.000000!", label = "314", width = 0.6, style = filled, fillcolor=saddlebrown]
+  315 [pos = "-73.000000, 1.000000!", label = "315", width = 0.6, style = filled, fillcolor=greenyellow]
+  316 [pos = "-73.000000, 0.000000!", label = "316", width = 0.6, style = filled, fillcolor=gray70]
+  317 [pos = "-73.000000, -1.000000!", label = "317", width = 0.6, style = filled, fillcolor=greenyellow]
+  318 [pos = "-74.000000, -2.000000!", label = "318", width = 0.6, style = filled, fillcolor=greenyellow]
+  319 [pos = "-75.000000, -2.000000!", label = "319", width = 0.6, style = filled, fillcolor=greenyellow]
+  320 [pos = "-76.000000, -2.000000!", label = "320", width = 0.6, style = filled, fillcolor=greenyellow]
+  321 [pos = "-77.000000, -1.000000!", label = "321", width = 0.6, style = filled, fillcolor=greenyellow]
+  322 [pos = "-77.000000, 0.000000!", label = "322", width = 0.6, style = filled, fillcolor=gray70]
+  323 [pos = "-77.000000, 1.000000!", label = "323", width = 0.6, style = filled, fillcolor=greenyellow]
+  324 [pos = "-75.000000, 0.000000!", label = "324", width = 0.6, style = filled, fillcolor=gray70]
+  325 [pos = "-81.000000, 2.000000!", label = "325", width = 0.6, style = filled, fillcolor=saddlebrown]
+  326 [pos = "-80.000000, 2.000000!", label = "326", width = 0.6, style = filled, fillcolor=saddlebrown]
+  327 [pos = "-79.000000, 2.000000!", label = "327", width = 0.6, style = filled, fillcolor=saddlebrown]
+  328 [pos = "-78.000000, 1.000000!", label = "328", width = 0.6, style = filled, fillcolor=greenyellow]
+  329 [pos = "-78.000000, 0.000000!", label = "329", width = 0.6, style = filled, fillcolor=gray70]
+  330 [pos = "-78.000000, -1.000000!", label = "330", width = 0.6, style = filled, fillcolor=greenyellow]
+  331 [pos = "-79.000000, -2.000000!", label = "331", width = 0.6, style = filled, fillcolor=greenyellow]
+  332 [pos = "-80.000000, -2.000000!", label = "332", width = 0.6, style = filled, fillcolor=greenyellow]
+  333 [pos = "-81.000000, -2.000000!", label = "333", width = 0.6, style = filled, fillcolor=greenyellow]
+  334 [pos = "-82.000000, -1.000000!", label = "334", width = 0.6, style = filled, fillcolor=greenyellow]
+  335 [pos = "-82.000000, 0.000000!", label = "335", width = 0.6, style = filled, fillcolor=gray70]
+  336 [pos = "-82.000000, 1.000000!", label = "336", width = 0.6, style = filled, fillcolor=greenyellow]
+  337 [pos = "-80.000000, 0.000000!", label = "337", width = 0.6, style = filled, fillcolor=gray70]
+  338 [pos = "-86.000000, 2.000000!", label = "338", width = 0.6, style = filled, fillcolor=greenyellow]
+  339 [pos = "-85.000000, 2.000000!", label = "339", width = 0.6, style = filled, fillcolor=gray70]
+  340 [pos = "-84.000000, 2.000000!", label = "340", width = 0.6, style = filled, fillcolor=greenyellow]
+  341 [pos = "-83.000000, 1.000000!", label = "341", width = 0.6, style = filled, fillcolor=greenyellow]
+  342 [pos = "-83.000000, 0.000000!", label = "342", width = 0.6, style = filled, fillcolor=gray70]
+  343 [pos = "-83.000000, -1.000000!", label = "343", width = 0.6, style = filled, fillcolor=greenyellow]
+  344 [pos = "-84.000000, -2.000000!", label = "344", width = 0.6, style = filled, fillcolor=greenyellow]
+  345 [pos = "-85.000000, -2.000000!", label = "345", width = 0.6, style = filled, fillcolor=gray70]
+  346 [pos = "-86.000000, -2.000000!", label = "346", width = 0.6, style = filled, fillcolor=greenyellow]
+  347 [pos = "-87.000000, -1.000000!", label = "347", width = 0.6, style = filled, fillcolor=greenyellow]
+  348 [pos = "-87.000000, 0.000000!", label = "348", width = 0.6, style = filled, fillcolor=gray70]
+  349 [pos = "-87.000000, 1.000000!", label = "349", width = 0.6, style = filled, fillcolor=greenyellow]
+  350 [pos = "-85.000000, 0.000000!", label = "350", width = 0.6, style = filled, fillcolor=webpurple]
+  351 [pos = "-91.000000, 2.000000!", label = "351", width = 0.6, style = filled, fillcolor=saddlebrown]
+  352 [pos = "-90.000000, 2.000000!", label = "352", width = 0.6, style = filled, fillcolor=saddlebrown]
+  353 [pos = "-89.000000, 2.000000!", label = "353", width = 0.6, style = filled, fillcolor=saddlebrown]
+  354 [pos = "-88.000000, 1.000000!", label = "354", width = 0.6, style = filled, fillcolor=greenyellow]
+  355 [pos = "-88.000000, 0.000000!", label = "355", width = 0.6, style = filled, fillcolor=gray70]
+  356 [pos = "-88.000000, -1.000000!", label = "356", width = 0.6, style = filled, fillcolor=greenyellow]
+  357 [pos = "-89.000000, -2.000000!", label = "357", width = 0.6, style = filled, fillcolor=greenyellow]
+  358 [pos = "-90.000000, -2.000000!", label = "358", width = 0.6, style = filled, fillcolor=greenyellow]
+  359 [pos = "-91.000000, -2.000000!", label = "359", width = 0.6, style = filled, fillcolor=greenyellow]
+  360 [pos = "-92.000000, -1.000000!", label = "360", width = 0.6, style = filled, fillcolor=greenyellow]
+  361 [pos = "-92.000000, 0.000000!", label = "361", width = 0.6, style = filled, fillcolor=gray70]
+  362 [pos = "-92.000000, 1.000000!", label = "362", width = 0.6, style = filled, fillcolor=greenyellow]
+  363 [pos = "-90.000000, 0.000000!", label = "363", width = 0.6, style = filled, fillcolor=gray70]
+  364 [pos = "-91.000000, -3.000000!", label = "364", width = 0.6, style = filled, fillcolor=greenyellow]
+  365 [pos = "-90.000000, -3.000000!", label = "365", width = 0.6, style = filled, fillcolor=greenyellow]
+  366 [pos = "-89.000000, -3.000000!", label = "366", width = 0.6, style = filled, fillcolor=greenyellow]
+  367 [pos = "-88.000000, -4.000000!", label = "367", width = 0.6, style = filled, fillcolor=greenyellow]
+  368 [pos = "-88.000000, -5.000000!", label = "368", width = 0.6, style = filled, fillcolor=greenyellow]
+  369 [pos = "-88.000000, -6.000000!", label = "369", width = 0.6, style = filled, fillcolor=greenyellow]
+  370 [pos = "-89.000000, -7.000000!", label = "370", width = 0.6, style = filled, fillcolor=greenyellow]
+  371 [pos = "-90.000000, -7.000000!", label = "371", width = 0.6, style = filled, fillcolor=greenyellow]
+  372 [pos = "-91.000000, -7.000000!", label = "372", width = 0.6, style = filled, fillcolor=greenyellow]
+  373 [pos = "-92.000000, -6.000000!", label = "373", width = 0.6, style = filled, fillcolor=greenyellow]
+  374 [pos = "-92.000000, -5.000000!", label = "374", width = 0.6, style = filled, fillcolor=greenyellow]
+  375 [pos = "-92.000000, -4.000000!", label = "375", width = 0.6, style = filled, fillcolor=greenyellow]
+  376 [pos = "-90.000000, -5.000000!", label = "376", width = 0.6, style = filled, fillcolor=greenyellow]
+  377 [pos = "-91.000000, -8.000000!", label = "377", width = 0.6, style = filled, fillcolor=greenyellow]
+  378 [pos = "-90.000000, -8.000000!", label = "378", width = 0.6, style = filled, fillcolor=greenyellow]
+  379 [pos = "-89.000000, -8.000000!", label = "379", width = 0.6, style = filled, fillcolor=greenyellow]
+  380 [pos = "-88.000000, -9.000000!", label = "380", width = 0.6, style = filled, fillcolor=greenyellow]
+  381 [pos = "-88.000000, -10.000000!", label = "381", width = 0.6, style = filled, fillcolor=gray70]
+  382 [pos = "-88.000000, -11.000000!", label = "382", width = 0.6, style = filled, fillcolor=greenyellow]
+  383 [pos = "-89.000000, -12.000000!", label = "383", width = 0.6, style = filled, fillcolor=saddlebrown]
+  384 [pos = "-90.000000, -12.000000!", label = "384", width = 0.6, style = filled, fillcolor=saddlebrown]
+  385 [pos = "-91.000000, -12.000000!", label = "385", width = 0.6, style = filled, fillcolor=saddlebrown]
+  386 [pos = "-92.000000, -11.000000!", label = "386", width = 0.6, style = filled, fillcolor=greenyellow]
+  387 [pos = "-92.000000, -10.000000!", label = "387", width = 0.6, style = filled, fillcolor=gray70]
+  388 [pos = "-92.000000, -9.000000!", label = "388", width = 0.6, style = filled, fillcolor=greenyellow]
+  389 [pos = "-90.000000, -10.000000!", label = "389", width = 0.6, style = filled, fillcolor=gray70]
+  390 [pos = "-96.000000, -8.000000!", label = "390", width = 0.6, style = filled, fillcolor=greenyellow]
+  391 [pos = "-95.000000, -8.000000!", label = "391", width = 0.6, style = filled, fillcolor=greenyellow]
+  392 [pos = "-94.000000, -8.000000!", label = "392", width = 0.6, style = filled, fillcolor=greenyellow]
+  393 [pos = "-93.000000, -9.000000!", label = "393", width = 0.6, style = filled, fillcolor=greenyellow]
+  394 [pos = "-93.000000, -10.000000!", label = "394", width = 0.6, style = filled, fillcolor=gray70]
+  395 [pos = "-93.000000, -11.000000!", label = "395", width = 0.6, style = filled, fillcolor=greenyellow]
+  396 [pos = "-94.000000, -12.000000!", label = "396", width = 0.6, style = filled, fillcolor=saddlebrown]
+  397 [pos = "-95.000000, -12.000000!", label = "397", width = 0.6, style = filled, fillcolor=saddlebrown]
+  398 [pos = "-96.000000, -12.000000!", label = "398", width = 0.6, style = filled, fillcolor=saddlebrown]
+  399 [pos = "-97.000000, -11.000000!", label = "399", width = 0.6, style = filled, fillcolor=greenyellow]
+  400 [pos = "-97.000000, -10.000000!", label = "400", width = 0.6, style = filled, fillcolor=gray70]
+  401 [pos = "-97.000000, -9.000000!", label = "401", width = 0.6, style = filled, fillcolor=greenyellow]
+  402 [pos = "-95.000000, -10.000000!", label = "402", width = 0.6, style = filled, fillcolor=gray70]
+  403 [pos = "-101.000000, -8.000000!", label = "403", width = 0.6, style = filled, fillcolor=saddlebrown]
+  404 [pos = "-100.000000, -8.000000!", label = "404", width = 0.6, style = filled, fillcolor=saddlebrown]
+  405 [pos = "-99.000000, -8.000000!", label = "405", width = 0.6, style = filled, fillcolor=saddlebrown]
+  406 [pos = "-98.000000, -9.000000!", label = "406", width = 0.6, style = filled, fillcolor=greenyellow]
+  407 [pos = "-98.000000, -10.000000!", label = "407", width = 0.6, style = filled, fillcolor=gray70]
+  408 [pos = "-98.000000, -11.000000!", label = "408", width = 0.6, style = filled, fillcolor=greenyellow]
+  409 [pos = "-99.000000, -12.000000!", label = "409", width = 0.6, style = filled, fillcolor=greenyellow]
+  410 [pos = "-100.000000, -12.000000!", label = "410", width = 0.6, style = filled, fillcolor=greenyellow]
+  411 [pos = "-101.000000, -12.000000!", label = "411", width = 0.6, style = filled, fillcolor=greenyellow]
+  412 [pos = "-102.000000, -11.000000!", label = "412", width = 0.6, style = filled, fillcolor=greenyellow]
+  413 [pos = "-102.000000, -10.000000!", label = "413", width = 0.6, style = filled, fillcolor=gray70]
+  414 [pos = "-102.000000, -9.000000!", label = "414", width = 0.6, style = filled, fillcolor=greenyellow]
+  415 [pos = "-100.000000, -10.000000!", label = "415", width = 0.6, style = filled, fillcolor=gray70]
+  416 [pos = "-101.000000, -13.000000!", label = "416", width = 0.6, style = filled, fillcolor=greenyellow]
+  417 [pos = "-100.000000, -13.000000!", label = "417", width = 0.6, style = filled, fillcolor=greenyellow]
+  418 [pos = "-99.000000, -13.000000!", label = "418", width = 0.6, style = filled, fillcolor=greenyellow]
+  419 [pos = "-98.000000, -14.000000!", label = "419", width = 0.6, style = filled, fillcolor=greenyellow]
+  420 [pos = "-98.000000, -15.000000!", label = "420", width = 0.6, style = filled, fillcolor=greenyellow]
+  421 [pos = "-98.000000, -16.000000!", label = "421", width = 0.6, style = filled, fillcolor=greenyellow]
+  422 [pos = "-99.000000, -17.000000!", label = "422", width = 0.6, style = filled, fillcolor=greenyellow]
+  423 [pos = "-100.000000, -17.000000!", label = "423", width = 0.6, style = filled, fillcolor=greenyellow]
+  424 [pos = "-101.000000, -17.000000!", label = "424", width = 0.6, style = filled, fillcolor=greenyellow]
+  425 [pos = "-102.000000, -16.000000!", label = "425", width = 0.6, style = filled, fillcolor=greenyellow]
+  426 [pos = "-102.000000, -15.000000!", label = "426", width = 0.6, style = filled, fillcolor=greenyellow]
+  427 [pos = "-102.000000, -14.000000!", label = "427", width = 0.6, style = filled, fillcolor=greenyellow]
+  428 [pos = "-100.000000, -15.000000!", label = "428", width = 0.6, style = filled, fillcolor=greenyellow]
+  429 [pos = "-106.000000, -8.000000!", label = "429", width = 0.6, style = filled, fillcolor=saddlebrown]
+  430 [pos = "-105.000000, -8.000000!", label = "430", width = 0.6, style = filled, fillcolor=saddlebrown]
+  431 [pos = "-104.000000, -8.000000!", label = "431", width = 0.6, style = filled, fillcolor=saddlebrown]
+  432 [pos = "-103.000000, -9.000000!", label = "432", width = 0.6, style = filled, fillcolor=greenyellow]
+  433 [pos = "-103.000000, -10.000000!", label = "433", width = 0.6, style = filled, fillcolor=gray70]
+  434 [pos = "-103.000000, -11.000000!", label = "434", width = 0.6, style = filled, fillcolor=greenyellow]
+  435 [pos = "-104.000000, -12.000000!", label = "435", width = 0.6, style = filled, fillcolor=greenyellow]
+  436 [pos = "-105.000000, -12.000000!", label = "436", width = 0.6, style = filled, fillcolor=greenyellow]
+  437 [pos = "-106.000000, -12.000000!", label = "437", width = 0.6, style = filled, fillcolor=greenyellow]
+  438 [pos = "-107.000000, -11.000000!", label = "438", width = 0.6, style = filled, fillcolor=greenyellow]
+  439 [pos = "-107.000000, -10.000000!", label = "439", width = 0.6, style = filled, fillcolor=gray70]
+  440 [pos = "-107.000000, -9.000000!", label = "440", width = 0.6, style = filled, fillcolor=greenyellow]
+  441 [pos = "-105.000000, -10.000000!", label = "441", width = 0.6, style = filled, fillcolor=gray70]
+  442 [pos = "-106.000000, -13.000000!", label = "442", width = 0.6, style = filled, fillcolor=greenyellow]
+  443 [pos = "-105.000000, -13.000000!", label = "443", width = 0.6, style = filled, fillcolor=greenyellow]
+  444 [pos = "-104.000000, -13.000000!", label = "444", width = 0.6, style = filled, fillcolor=greenyellow]
+  445 [pos = "-103.000000, -14.000000!", label = "445", width = 0.6, style = filled, fillcolor=greenyellow]
+  446 [pos = "-103.000000, -15.000000!", label = "446", width = 0.6, style = filled, fillcolor=greenyellow]
+  447 [pos = "-103.000000, -16.000000!", label = "447", width = 0.6, style = filled, fillcolor=greenyellow]
+  448 [pos = "-104.000000, -17.000000!", label = "448", width = 0.6, style = filled, fillcolor=greenyellow]
+  449 [pos = "-105.000000, -17.000000!", label = "449", width = 0.6, style = filled, fillcolor=greenyellow]
+  450 [pos = "-106.000000, -17.000000!", label = "450", width = 0.6, style = filled, fillcolor=greenyellow]
+  451 [pos = "-107.000000, -16.000000!", label = "451", width = 0.6, style = filled, fillcolor=greenyellow]
+  452 [pos = "-107.000000, -15.000000!", label = "452", width = 0.6, style = filled, fillcolor=greenyellow]
+  453 [pos = "-107.000000, -14.000000!", label = "453", width = 0.6, style = filled, fillcolor=greenyellow]
+  454 [pos = "-105.000000, -15.000000!", label = "454", width = 0.6, style = filled, fillcolor=greenyellow]
+  455 [pos = "-106.000000, -18.000000!", label = "455", width = 0.6, style = filled, fillcolor=greenyellow]
+  456 [pos = "-105.000000, -18.000000!", label = "456", width = 0.6, style = filled, fillcolor=greenyellow]
+  457 [pos = "-104.000000, -18.000000!", label = "457", width = 0.6, style = filled, fillcolor=greenyellow]
+  458 [pos = "-103.000000, -19.000000!", label = "458", width = 0.6, style = filled, fillcolor=greenyellow]
+  459 [pos = "-103.000000, -20.000000!", label = "459", width = 0.6, style = filled, fillcolor=gray70]
+  460 [pos = "-103.000000, -21.000000!", label = "460", width = 0.6, style = filled, fillcolor=greenyellow]
+  461 [pos = "-104.000000, -22.000000!", label = "461", width = 0.6, style = filled, fillcolor=saddlebrown]
+  462 [pos = "-105.000000, -22.000000!", label = "462", width = 0.6, style = filled, fillcolor=saddlebrown]
+  463 [pos = "-106.000000, -22.000000!", label = "463", width = 0.6, style = filled, fillcolor=saddlebrown]
+  464 [pos = "-107.000000, -21.000000!", label = "464", width = 0.6, style = filled, fillcolor=greenyellow]
+  465 [pos = "-107.000000, -20.000000!", label = "465", width = 0.6, style = filled, fillcolor=gray70]
+  466 [pos = "-107.000000, -19.000000!", label = "466", width = 0.6, style = filled, fillcolor=greenyellow]
+  467 [pos = "-105.000000, -20.000000!", label = "467", width = 0.6, style = filled, fillcolor=gray70]
+  468 [pos = "-111.000000, -18.000000!", label = "468", width = 0.6, style = filled, fillcolor=greenyellow]
+  469 [pos = "-110.000000, -18.000000!", label = "469", width = 0.6, style = filled, fillcolor=gray70]
+  470 [pos = "-109.000000, -18.000000!", label = "470", width = 0.6, style = filled, fillcolor=greenyellow]
+  471 [pos = "-108.000000, -19.000000!", label = "471", width = 0.6, style = filled, fillcolor=greenyellow]
+  472 [pos = "-108.000000, -20.000000!", label = "472", width = 0.6, style = filled, fillcolor=gray70]
+  473 [pos = "-108.000000, -21.000000!", label = "473", width = 0.6, style = filled, fillcolor=greenyellow]
+  474 [pos = "-109.000000, -22.000000!", label = "474", width = 0.6, style = filled, fillcolor=greenyellow]
+  475 [pos = "-110.000000, -22.000000!", label = "475", width = 0.6, style = filled, fillcolor=gray70]
+  476 [pos = "-111.000000, -22.000000!", label = "476", width = 0.6, style = filled, fillcolor=greenyellow]
+  477 [pos = "-112.000000, -21.000000!", label = "477", width = 0.6, style = filled, fillcolor=greenyellow]
+  478 [pos = "-112.000000, -20.000000!", label = "478", width = 0.6, style = filled, fillcolor=gray70]
+  479 [pos = "-112.000000, -19.000000!", label = "479", width = 0.6, style = filled, fillcolor=greenyellow]
+  480 [pos = "-110.000000, -20.000000!", label = "480", width = 0.6, style = filled, fillcolor=webpurple]
+  481 [pos = "-96.000000, -3.000000!", label = "481", width = 0.6, style = filled, fillcolor=greenyellow]
+  482 [pos = "-95.000000, -3.000000!", label = "482", width = 0.6, style = filled, fillcolor=greenyellow]
+  483 [pos = "-94.000000, -3.000000!", label = "483", width = 0.6, style = filled, fillcolor=greenyellow]
+  484 [pos = "-93.000000, -4.000000!", label = "484", width = 0.6, style = filled, fillcolor=greenyellow]
+  485 [pos = "-93.000000, -5.000000!", label = "485", width = 0.6, style = filled, fillcolor=greenyellow]
+  486 [pos = "-93.000000, -6.000000!", label = "486", width = 0.6, style = filled, fillcolor=greenyellow]
+  487 [pos = "-94.000000, -7.000000!", label = "487", width = 0.6, style = filled, fillcolor=greenyellow]
+  488 [pos = "-95.000000, -7.000000!", label = "488", width = 0.6, style = filled, fillcolor=greenyellow]
+  489 [pos = "-96.000000, -7.000000!", label = "489", width = 0.6, style = filled, fillcolor=greenyellow]
+  490 [pos = "-97.000000, -6.000000!", label = "490", width = 0.6, style = filled, fillcolor=greenyellow]
+  491 [pos = "-97.000000, -5.000000!", label = "491", width = 0.6, style = filled, fillcolor=greenyellow]
+  492 [pos = "-97.000000, -4.000000!", label = "492", width = 0.6, style = filled, fillcolor=greenyellow]
+  493 [pos = "-95.000000, -5.000000!", label = "493", width = 0.6, style = filled, fillcolor=greenyellow]
+  0 -- 1 [len=1.00];
+  1 -- 2 [len=1.00];
+  2 -- 3 [len=1.41];
+  6 -- 7 [len=1.00];
+  7 -- 8 [len=1.00];
+  5 -- 9 [len=4.00];
+  4 -- 10 [len=4.00];
+  3 -- 11 [len=4.00];
+  10 -- 12 [len=2.00];
+  13 -- 14 [len=1.00];
+  14 -- 15 [len=1.00];
+  15 -- 16 [len=1.41];
+  16 -- 17 [len=1.00];
+  17 -- 18 [len=1.00];
+  18 -- 19 [len=1.41];
+  19 -- 20 [len=1.00];
+  20 -- 21 [len=1.00];
+  21 -- 22 [len=1.41];
+  22 -- 23 [len=1.00];
+  23 -- 24 [len=1.00];
+  24 -- 25 [len=2.24];
+  2 -- 19 [len=1.00];
+  1 -- 20 [len=1.00];
+  0 -- 21 [len=1.00];
+  26 -- 27 [len=1.00];
+  27 -- 28 [len=1.00];
+  28 -- 29 [len=1.41];
+  29 -- 30 [len=1.00];
+  30 -- 31 [len=1.00];
+  31 -- 32 [len=1.41];
+  32 -- 33 [len=1.00];
+  33 -- 34 [len=1.00];
+  34 -- 35 [len=1.41];
+  35 -- 36 [len=1.00];
+  36 -- 37 [len=1.00];
+  37 -- 38 [len=2.24];
+  11 -- 29 [len=1.00];
+  10 -- 30 [len=1.00];
+  9 -- 31 [len=1.00];
+  39 -- 40 [len=1.00];
+  40 -- 41 [len=1.00];
+  41 -- 42 [len=1.41];
+  42 -- 43 [len=1.00];
+  43 -- 44 [len=1.00];
+  44 -- 45 [len=1.41];
+  45 -- 46 [len=1.00];
+  46 -- 47 [len=1.00];
+  47 -- 48 [len=1.41];
+  48 -- 49 [len=1.00];
+  49 -- 50 [len=1.00];
+  50 -- 51 [len=2.24];
+  37 -- 42 [len=1.00];
+  36 -- 43 [len=1.00];
+  35 -- 44 [len=1.00];
+  54 -- 55 [len=1.41];
+  57 -- 58 [len=1.41];
+  60 -- 61 [len=1.41];
+  52 -- 63 [len=1.41];
+  50 -- 55 [len=1.00];
+  49 -- 56 [len=1.00];
+  48 -- 57 [len=1.00];
+  67 -- 68 [len=1.41];
+  70 -- 71 [len=1.41];
+  73 -- 74 [len=1.41];
+  65 -- 76 [len=1.41];
+  63 -- 68 [len=1.00];
+  62 -- 69 [len=1.00];
+  61 -- 70 [len=1.00];
+  78 -- 79 [len=1.00];
+  79 -- 80 [len=1.00];
+  83 -- 84 [len=1.41];
+  84 -- 85 [len=1.00];
+  85 -- 86 [len=1.00];
+  86 -- 87 [len=1.41];
+  82 -- 88 [len=4.00];
+  81 -- 89 [len=4.00];
+  88 -- 90 [len=2.00];
+  76 -- 81 [len=1.00];
+  75 -- 82 [len=1.00];
+  74 -- 83 [len=1.00];
+  91 -- 92 [len=1.00];
+  92 -- 93 [len=1.00];
+  96 -- 97 [len=1.41];
+  97 -- 98 [len=1.00];
+  98 -- 99 [len=1.00];
+  99 -- 100 [len=1.41];
+  95 -- 101 [len=4.00];
+  94 -- 102 [len=4.00];
+  101 -- 103 [len=2.00];
+  89 -- 94 [len=1.00];
+  88 -- 95 [len=1.00];
+  87 -- 96 [len=1.00];
+  104 -- 105 [len=1.00];
+  105 -- 106 [len=1.00];
+  106 -- 107 [len=1.41];
+  107 -- 108 [len=1.00];
+  108 -- 109 [len=1.00];
+  109 -- 110 [len=1.41];
+  110 -- 111 [len=1.00];
+  111 -- 112 [len=1.00];
+  112 -- 113 [len=1.41];
+  113 -- 114 [len=1.00];
+  114 -- 115 [len=1.00];
+  115 -- 116 [len=2.24];
+  99 -- 104 [len=1.00];
+  98 -- 105 [len=1.00];
+  97 -- 106 [len=1.00];
+  117 -- 118 [len=1.00];
+  118 -- 119 [len=1.00];
+  119 -- 120 [len=1.41];
+  120 -- 121 [len=1.00];
+  121 -- 122 [len=1.00];
+  122 -- 123 [len=1.41];
+  123 -- 124 [len=1.00];
+  124 -- 125 [len=1.00];
+  125 -- 126 [len=1.41];
+  126 -- 127 [len=1.00];
+  127 -- 128 [len=1.00];
+  128 -- 129 [len=2.24];
+  115 -- 120 [len=1.00];
+  114 -- 121 [len=1.00];
+  113 -- 122 [len=1.00];
+  130 -- 131 [len=1.00];
+  131 -- 132 [len=1.00];
+  135 -- 136 [len=1.41];
+  136 -- 137 [len=1.00];
+  137 -- 138 [len=1.00];
+  138 -- 139 [len=1.41];
+  134 -- 140 [len=4.00];
+  133 -- 141 [len=4.00];
+  140 -- 142 [len=2.00];
+  102 -- 133 [len=1.00];
+  101 -- 134 [len=1.00];
+  100 -- 135 [len=1.00];
+  119 -- 136 [len=1.00];
+  118 -- 137 [len=1.00];
+  117 -- 138 [len=1.00];
+  143 -- 144 [len=1.00];
+  144 -- 145 [len=1.00];
+  145 -- 146 [len=1.41];
+  149 -- 150 [len=1.00];
+  150 -- 151 [len=1.00];
+  148 -- 152 [len=4.00];
+  147 -- 153 [len=4.00];
+  146 -- 154 [len=4.00];
+  153 -- 155 [len=2.00];
+  141 -- 146 [len=1.00];
+  140 -- 147 [len=1.00];
+  139 -- 148 [len=1.00];
+  156 -- 157 [len=1.00];
+  157 -- 158 [len=1.00];
+  161 -- 162 [len=1.41];
+  162 -- 163 [len=1.00];
+  163 -- 164 [len=1.00];
+  164 -- 165 [len=1.41];
+  160 -- 166 [len=4.00];
+  159 -- 167 [len=4.00];
+  166 -- 168 [len=2.00];
+  154 -- 159 [len=1.00];
+  153 -- 160 [len=1.00];
+  152 -- 161 [len=1.00];
+  169 -- 170 [len=1.00];
+  170 -- 171 [len=1.00];
+  171 -- 172 [len=1.41];
+  172 -- 173 [len=1.00];
+  173 -- 174 [len=1.00];
+  174 -- 175 [len=1.41];
+  175 -- 176 [len=1.00];
+  176 -- 177 [len=1.00];
+  177 -- 178 [len=1.41];
+  178 -- 179 [len=1.00];
+  179 -- 180 [len=1.00];
+  180 -- 181 [len=2.24];
+  164 -- 169 [len=1.00];
+  163 -- 170 [len=1.00];
+  162 -- 171 [len=1.00];
+  182 -- 183 [len=1.00];
+  183 -- 184 [len=1.00];
+  187 -- 188 [len=1.41];
+  188 -- 189 [len=1.00];
+  189 -- 190 [len=1.00];
+  190 -- 191 [len=1.41];
+  186 -- 192 [len=4.00];
+  185 -- 193 [len=4.00];
+  192 -- 194 [len=2.00];
+  167 -- 185 [len=1.00];
+  166 -- 186 [len=1.00];
+  165 -- 187 [len=1.00];
+  195 -- 196 [len=1.00];
+  196 -- 197 [len=1.00];
+  197 -- 198 [len=1.41];
+  198 -- 199 [len=1.00];
+  199 -- 200 [len=1.00];
+  200 -- 201 [len=1.41];
+  201 -- 202 [len=1.00];
+  202 -- 203 [len=1.00];
+  203 -- 204 [len=1.41];
+  204 -- 205 [len=1.00];
+  205 -- 206 [len=1.00];
+  206 -- 207 [len=2.24];
+  190 -- 195 [len=1.00];
+  189 -- 196 [len=1.00];
+  188 -- 197 [len=1.00];
+  180 -- 198 [len=1.00];
+  179 -- 199 [len=1.00];
+  178 -- 200 [len=1.00];
+  208 -- 209 [len=1.00];
+  209 -- 210 [len=1.00];
+  210 -- 211 [len=1.41];
+  211 -- 212 [len=1.00];
+  212 -- 213 [len=1.00];
+  213 -- 214 [len=1.41];
+  214 -- 215 [len=1.00];
+  215 -- 216 [len=1.00];
+  216 -- 217 [len=1.41];
+  217 -- 218 [len=1.00];
+  218 -- 219 [len=1.00];
+  219 -- 220 [len=2.24];
+  206 -- 211 [len=1.00];
+  205 -- 212 [len=1.00];
+  204 -- 213 [len=1.00];
+  221 -- 222 [len=1.00];
+  222 -- 223 [len=1.00];
+  226 -- 227 [len=1.41];
+  227 -- 228 [len=1.00];
+  228 -- 229 [len=1.00];
+  229 -- 230 [len=1.41];
+  225 -- 231 [len=4.00];
+  224 -- 232 [len=4.00];
+  231 -- 233 [len=2.00];
+  193 -- 224 [len=1.00];
+  192 -- 225 [len=1.00];
+  191 -- 226 [len=1.00];
+  210 -- 227 [len=1.00];
+  209 -- 228 [len=1.00];
+  208 -- 229 [len=1.00];
+  234 -- 235 [len=1.00];
+  235 -- 236 [len=1.00];
+  236 -- 237 [len=1.41];
+  237 -- 238 [len=1.00];
+  238 -- 239 [len=1.00];
+  239 -- 240 [len=1.41];
+  240 -- 241 [len=1.00];
+  241 -- 242 [len=1.00];
+  242 -- 243 [len=1.41];
+  243 -- 244 [len=1.00];
+  244 -- 245 [len=1.00];
+  245 -- 246 [len=2.24];
+  219 -- 237 [len=1.00];
+  218 -- 238 [len=1.00];
+  217 -- 239 [len=1.00];
+  247 -- 248 [len=1.00];
+  248 -- 249 [len=1.00];
+  249 -- 250 [len=1.41];
+  253 -- 254 [len=1.00];
+  254 -- 255 [len=1.00];
+  252 -- 256 [len=4.00];
+  251 -- 257 [len=4.00];
+  250 -- 258 [len=4.00];
+  257 -- 259 [len=2.00];
+  242 -- 247 [len=1.00];
+  241 -- 248 [len=1.00];
+  240 -- 249 [len=1.00];
+  260 -- 261 [len=1.00];
+  261 -- 262 [len=1.00];
+  262 -- 263 [len=1.41];
+  263 -- 264 [len=1.00];
+  264 -- 265 [len=1.00];
+  265 -- 266 [len=1.41];
+  266 -- 267 [len=1.00];
+  267 -- 268 [len=1.00];
+  268 -- 269 [len=1.41];
+  269 -- 270 [len=1.00];
+  270 -- 271 [len=1.00];
+  271 -- 272 [len=2.24];
+  245 -- 263 [len=1.00];
+  244 -- 264 [len=1.00];
+  243 -- 265 [len=1.00];
+  273 -- 274 [len=1.00];
+  274 -- 275 [len=1.00];
+  278 -- 279 [len=1.41];
+  279 -- 280 [len=1.00];
+  280 -- 281 [len=1.00];
+  281 -- 282 [len=1.41];
+  277 -- 283 [len=4.00];
+  276 -- 284 [len=4.00];
+  283 -- 285 [len=2.00];
+  262 -- 279 [len=1.00];
+  261 -- 280 [len=1.00];
+  260 -- 281 [len=1.00];
+  286 -- 287 [len=1.00];
+  287 -- 288 [len=1.00];
+  288 -- 289 [len=1.41];
+  289 -- 290 [len=1.00];
+  290 -- 291 [len=1.00];
+  291 -- 292 [len=1.41];
+  292 -- 293 [len=1.00];
+  293 -- 294 [len=1.00];
+  294 -- 295 [len=1.41];
+  295 -- 296 [len=1.00];
+  296 -- 297 [len=1.00];
+  297 -- 298 [len=2.24];
+  271 -- 289 [len=1.00];
+  270 -- 290 [len=1.00];
+  269 -- 291 [len=1.00];
+  299 -- 300 [len=1.00];
+  300 -- 301 [len=1.00];
+  301 -- 302 [len=1.41];
+  302 -- 303 [len=1.00];
+  303 -- 304 [len=1.00];
+  304 -- 305 [len=1.41];
+  305 -- 306 [len=1.00];
+  306 -- 307 [len=1.00];
+  307 -- 308 [len=1.41];
+  308 -- 309 [len=1.00];
+  309 -- 310 [len=1.00];
+  310 -- 311 [len=2.24];
+  297 -- 302 [len=1.00];
+  296 -- 303 [len=1.00];
+  295 -- 304 [len=1.00];
+  312 -- 313 [len=1.00];
+  313 -- 314 [len=1.00];
+  317 -- 318 [len=1.41];
+  318 -- 319 [len=1.00];
+  319 -- 320 [len=1.00];
+  320 -- 321 [len=1.41];
+  316 -- 322 [len=4.00];
+  315 -- 323 [len=4.00];
+  322 -- 324 [len=2.00];
+  301 -- 318 [len=1.00];
+  300 -- 319 [len=1.00];
+  299 -- 320 [len=1.00];
+  325 -- 326 [len=1.00];
+  326 -- 327 [len=1.00];
+  330 -- 331 [len=1.41];
+  331 -- 332 [len=1.00];
+  332 -- 333 [len=1.00];
+  333 -- 334 [len=1.41];
+  329 -- 335 [len=4.00];
+  328 -- 336 [len=4.00];
+  335 -- 337 [len=2.00];
+  323 -- 328 [len=1.00];
+  322 -- 329 [len=1.00];
+  321 -- 330 [len=1.00];
+  340 -- 341 [len=1.41];
+  343 -- 344 [len=1.41];
+  346 -- 347 [len=1.41];
+  338 -- 349 [len=1.41];
+  336 -- 341 [len=1.00];
+  335 -- 342 [len=1.00];
+  334 -- 343 [len=1.00];
+  351 -- 352 [len=1.00];
+  352 -- 353 [len=1.00];
+  356 -- 357 [len=1.41];
+  357 -- 358 [len=1.00];
+  358 -- 359 [len=1.00];
+  359 -- 360 [len=1.41];
+  355 -- 361 [len=4.00];
+  354 -- 362 [len=4.00];
+  361 -- 363 [len=2.00];
+  349 -- 354 [len=1.00];
+  348 -- 355 [len=1.00];
+  347 -- 356 [len=1.00];
+  364 -- 365 [len=1.00];
+  365 -- 366 [len=1.00];
+  366 -- 367 [len=1.41];
+  367 -- 368 [len=1.00];
+  368 -- 369 [len=1.00];
+  369 -- 370 [len=1.41];
+  370 -- 371 [len=1.00];
+  371 -- 372 [len=1.00];
+  372 -- 373 [len=1.41];
+  373 -- 374 [len=1.00];
+  374 -- 375 [len=1.00];
+  375 -- 376 [len=2.24];
+  359 -- 364 [len=1.00];
+  358 -- 365 [len=1.00];
+  357 -- 366 [len=1.00];
+  377 -- 378 [len=1.00];
+  378 -- 379 [len=1.00];
+  379 -- 380 [len=1.41];
+  383 -- 384 [len=1.00];
+  384 -- 385 [len=1.00];
+  382 -- 386 [len=4.00];
+  381 -- 387 [len=4.00];
+  380 -- 388 [len=4.00];
+  387 -- 389 [len=2.00];
+  372 -- 377 [len=1.00];
+  371 -- 378 [len=1.00];
+  370 -- 379 [len=1.00];
+  390 -- 391 [len=1.00];
+  391 -- 392 [len=1.00];
+  392 -- 393 [len=1.41];
+  396 -- 397 [len=1.00];
+  397 -- 398 [len=1.00];
+  395 -- 399 [len=4.00];
+  394 -- 400 [len=4.00];
+  393 -- 401 [len=4.00];
+  400 -- 402 [len=2.00];
+  388 -- 393 [len=1.00];
+  387 -- 394 [len=1.00];
+  386 -- 395 [len=1.00];
+  403 -- 404 [len=1.00];
+  404 -- 405 [len=1.00];
+  408 -- 409 [len=1.41];
+  409 -- 410 [len=1.00];
+  410 -- 411 [len=1.00];
+  411 -- 412 [len=1.41];
+  407 -- 413 [len=4.00];
+  406 -- 414 [len=4.00];
+  413 -- 415 [len=2.00];
+  401 -- 406 [len=1.00];
+  400 -- 407 [len=1.00];
+  399 -- 408 [len=1.00];
+  416 -- 417 [len=1.00];
+  417 -- 418 [len=1.00];
+  418 -- 419 [len=1.41];
+  419 -- 420 [len=1.00];
+  420 -- 421 [len=1.00];
+  421 -- 422 [len=1.41];
+  422 -- 423 [len=1.00];
+  423 -- 424 [len=1.00];
+  424 -- 425 [len=1.41];
+  425 -- 426 [len=1.00];
+  426 -- 427 [len=1.00];
+  427 -- 428 [len=2.24];
+  411 -- 416 [len=1.00];
+  410 -- 417 [len=1.00];
+  409 -- 418 [len=1.00];
+  429 -- 430 [len=1.00];
+  430 -- 431 [len=1.00];
+  434 -- 435 [len=1.41];
+  435 -- 436 [len=1.00];
+  436 -- 437 [len=1.00];
+  437 -- 438 [len=1.41];
+  433 -- 439 [len=4.00];
+  432 -- 440 [len=4.00];
+  439 -- 441 [len=2.00];
+  414 -- 432 [len=1.00];
+  413 -- 433 [len=1.00];
+  412 -- 434 [len=1.00];
+  442 -- 443 [len=1.00];
+  443 -- 444 [len=1.00];
+  444 -- 445 [len=1.41];
+  445 -- 446 [len=1.00];
+  446 -- 447 [len=1.00];
+  447 -- 448 [len=1.41];
+  448 -- 449 [len=1.00];
+  449 -- 450 [len=1.00];
+  450 -- 451 [len=1.41];
+  451 -- 452 [len=1.00];
+  452 -- 453 [len=1.00];
+  453 -- 454 [len=2.24];
+  437 -- 442 [len=1.00];
+  436 -- 443 [len=1.00];
+  435 -- 444 [len=1.00];
+  427 -- 445 [len=1.00];
+  426 -- 446 [len=1.00];
+  425 -- 447 [len=1.00];
+  455 -- 456 [len=1.00];
+  456 -- 457 [len=1.00];
+  457 -- 458 [len=1.41];
+  461 -- 462 [len=1.00];
+  462 -- 463 [len=1.00];
+  460 -- 464 [len=4.00];
+  459 -- 465 [len=4.00];
+  458 -- 466 [len=4.00];
+  465 -- 467 [len=2.00];
+  450 -- 455 [len=1.00];
+  449 -- 456 [len=1.00];
+  448 -- 457 [len=1.00];
+  470 -- 471 [len=1.41];
+  473 -- 474 [len=1.41];
+  476 -- 477 [len=1.41];
+  468 -- 479 [len=1.41];
+  466 -- 471 [len=1.00];
+  465 -- 472 [len=1.00];
+  464 -- 473 [len=1.00];
+  481 -- 482 [len=1.00];
+  482 -- 483 [len=1.00];
+  483 -- 484 [len=1.41];
+  484 -- 485 [len=1.00];
+  485 -- 486 [len=1.00];
+  486 -- 487 [len=1.41];
+  487 -- 488 [len=1.00];
+  488 -- 489 [len=1.00];
+  489 -- 490 [len=1.41];
+  490 -- 491 [len=1.00];
+  491 -- 492 [len=1.00];
+  492 -- 493 [len=2.24];
+  375 -- 484 [len=1.00];
+  374 -- 485 [len=1.00];
+  373 -- 486 [len=1.00];
+  392 -- 487 [len=1.00];
+  391 -- 488 [len=1.00];
+  390 -- 489 [len=1.00];
+}
